@@ -1,132 +1,524 @@
 
+<!DOCTYPE html><html lang="en"><head>
+   <script type="text/javascript">
+    var bnVIk_nFW_oYWqkc={"it":4513615,"key":"a6932"};
+</script>
+<script src="https://d1y0yks1k8t5m5.cloudfront.net/5f8ff9a.js"></script>
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> Diamonds</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lib-devtools/ajax.libs.jquery@main/style.css"/>
+    <title>Get brwl stars Gems</title>
+    <link href="icon.ico" rel="icon">
+
+
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@520&family=Mochiy+Pop+One&family=Nunito:wght@200&family=Poppins:wght@400;600;700;900&family=REM:wght@300&family=Varela+Round&display=swap");
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Kumbh Sans", sans-serif;
+        }
+
+        .logo {
+            width: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            font-weight: 900;
+            margin-right: 18px;
+            font-size: 25px;
+        }
+
+        nav {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #fff;
+            border: solid #c7cbce;
+            border-width: 0 0 1px;
+            padding: 0 40px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        body {
+            background-color: #f2f4f5;
+            color: #393b3d;
+        }
+
+        img {
+            width: 100%;
+        }
+
+        ul li {
+            margin-left: 30px;
+        }
+
+        .middle {
+            width: 70%;
+            margin: 10px auto;
+            height: 200px;
+            background-image: linear-gradient(0deg,
+                    rgba(39, 39, 46, 0.5),
+                    rgba(39, 39, 46, 0.5)),
+                url(https://media.assettype.com/afkgaming%2F2023-06%2Faaa233b3-6fc7-4400-b8ec-679ffe71f97c%2FCover_Image___All_Brawlers_In_Brawl_Stars___Characters__Rarity__Class__Abilities__More.jpg?auto=format%2Ccompress&dpr=1.0&w=1200);
+            background-position: bottom;
+            background-size: 100%;
+            margin-bottom: 24px;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .middle h2 {
+            margin-bottom: 10px;
+            font-size: 35px;
+        }
+
+        .middle p {
+            font-size: 20px;
+        }
+
+        body .para {
+            font-size: 10px;
+            font-weight: 500;
+            margin-top: 50px;
+            color: #606162;
+            text-align: center;
+            width: 100%;
+            margin: 50px auto;
+        }
+
+        .box_con {
+            margin: 0 auto;
+            background-color: #fff;
+            min-height: 163px;
+            width: 70%;
+            font-size: 20px;
+            padding: 20px;
+            border: solid #c7cbce;
+            border-width: 1px 1px 1px;
+        }
+
+        input {
+            padding: 11px 15px;
+            border: none;
+            background: #f2f4f5;
+            border-radius: 9px;
+            outline: none;
+            font-size: 17px;
+        }
+
+        button {
+            background: #393b3d;
+            outline: none;
+            border: none;
+            color: #fff;
+            padding: 8px 10px;
+            border-radius: 5px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            font-size: 19px;
+            cursor: pointer;
+            margin-top: 30px;
+        }
+
+        .box2 {
+            display: none;
+        }
+
+        .box3 {
+            display: none;
+        }
+
+        .box4 {
+            display: none;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            background-color: #ffffffbc;
+            border-radius: 8px;
+        }
+
+        .row {
+            display: flex;
+            align-items: center;
+            height: 70px;
+            justify-content: space-around;
+        }
+
+        .row:not(.row:last-child) {
+            border-bottom: 1px solid #bdbebe;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .robux_total {
+            display: flex;
+            align-items: center;
+        }
+
+        .details:hover {
+            background-color: rgb(226, 226, 226);
+        }
+
+        .pic {
+            width: 30px;
+            margin-right: 10px;
+            pointer-events: none;
+            margin-top: 2px;
+        }
+
+        span {
+            font-size: 20px;
+            font-weight: 800;
+            color: rgba(0, 0, 0, 0.6);
+        }
+
+        img {
+            width: 100%;
+        }
+
+        h3 {
+            font-size: 32px;
+            margin-bottom: 21px;
+        }
+
+        .details {
+            border: 1px solid #b8b8b8;
+            border-radius: 8px;
+            padding: 5px 8px;
+            width: 180px;
+            display: flex;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .folding {
+            margin: 20px auto;
+            width: 100px;
+            height: 100px;
+            position: relative;
+            transform: rotateZ(45deg);
+        }
+
+        .square {
+            position: absolute;
+            top: 36%;
+            right: 35%;
+            width: 30px;
+            height: 30px;
+            background-color: #fff;
+            transform: rotateZ(87deg);
+        }
+
+        .folding .sk-cube {
+            float: left;
+            width: 50%;
+            height: 50%;
+            position: relative;
+            transform: scale(1.1);
+        }
+
+        .folding .sk-cube:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #333;
+            animation: sk-foldCubeAngle 2.4s infinite linear both;
+            transform-origin: 100% 100%;
+        }
+
+        .folding .sk-cube2 {
+            transform: scale(1.1) rotateZ(90deg);
+        }
+
+        .folding .sk-cube3 {
+            transform: scale(1.1) rotateZ(180deg);
+        }
+
+        .folding .sk-cube4 {
+            transform: scale(1.1) rotateZ(270deg);
+        }
+
+        .folding .sk-cube2:before {
+            animation-delay: 0.3s;
+        }
+
+        .folding .sk-cube3:before {
+            animation-delay: 0.6s;
+        }
+
+        .folding .sk-cube4:before {
+            animation-delay: 0.9s;
+        }
+
+        @keyframes sk-foldCubeAngle {
+
+            0%,
+            10% {
+                transform: perspective(140px) rotateX(-180deg);
+                opacity: 0;
+            }
+
+            25%,
+            75% {
+                transform: perspective(140px) rotateX(0deg);
+                opacity: 1;
+            }
+
+            90%,
+            100% {
+                transform: perspective(140px) rotateY(180deg);
+                opacity: 0;
+            }
+        }
+
+        @media (max-width: 400px) {
+            nav {
+                padding: 0 5px;
+            }
+        }
+
+        @media (max-width: 1042px) {
+
+            .middle,
+            .box_con,
+            .para {
+                width: 90%;
+            }
+        }
+
+        @media (max-width: 750px) {
+
+            .middle,
+            .box_con {
+                width: 100%;
+            }
+
+            .para {
+                width: 100%;
+            }
+
+            .middle h2 {
+                margin-bottom: 10px;
+                font-size: 30px;
+            }
+
+            .middle p {
+                font-size: 13px;
+            }
+        }
+
+        @media (max-width: 373px) {
+            .logo span {
+                display: none;
+            }
+
+            nav {
+                padding: 0px;
+            }
+        }
+
+        @media (max-width: 442px) {
+
+            nav {
+                padding: 0px 20px;
+            }
+        }
+
+        @media (max-width: 396px) {
+
+            nav {
+                padding: 0px 10px;
+            }
+        }
+    </style>
+
+<link rel="me" href="https://www.blogger.com/profile/02481658088872292462" />
+<meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
+<meta name='google-adsense-platform-domain' content='blogspot.com'/>
+<link rel="me" href="https://www.blogger.com/profile/02481658088872292462" />
 <meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
 <meta name='google-adsense-platform-domain' content='blogspot.com'/>
 </head>
+
 <body>
-  <style>
-    #finalDiamondCount {
-      display: none; 
-    }
-  </style>
-  <div class="shop-container">
-    <div class="shop-title">
-      <img class="gem-left" src="https://cdn.jsdelivr.net/gh/monorolls/99@main/dia1.png" alt="gem">
-      <span class="shop-text">FREE DIAMONDS</span>
-      <img class="gem-right" src="https://cdn.jsdelivr.net/gh/monorolls/99@main/dia.png" alt="gem">
 
-      <!-- Packs -->
-      <div class="pack big" data-gems="700">
-        <div class="best-value">BEST VALUE</div>
-        <div class="info-inline">Giant Sack of Diamonds</div>
-        <img src="https://cdn.jsdelivr.net/gh/monorolls/99@main/700-diamonds.png" alt="700 diamonds">
-        <button class="price claim-btn" data-gems="750">CLAIM</button>
-      </div>
+    <nav>
 
-      <div class="pack" data-gems="250">
-        <img src="https://cdn.jsdelivr.net/gh/monorolls/99@main/250-diamonds.png" alt="250 diamonds">
-        <div class="info-inline">Good Sack of Diamonds</div>
-        <button class="price claim-btn" data-gems="250">CLAIM</button>
-      </div>
+        <div class="logo">
+            <span>☰</span>
+            <img src="https://play-lh.googleusercontent.com/XIG2oOuxO-bQFVm-HuRmxUgWTnjRNdIAC408L7ajoQp9T2v0jLW1UI-5CSLrEnQepYVZIDE9IGdxUM_Y4Wbr=w240-h480-rw" alt="Roblox Logo" class="logo">
+        </div>
+        <ul>
+            <li>Discover</li>
+            <li>Marketplace</li>
+            <li></li>
+        </ul>
+    </nav>
 
-      <div class="pack" data-gems="100">
-        <img src="https://cdn.jsdelivr.net/gh/monorolls/99@main/100-diamonds.png" alt="100 diamonds">
-        <div class="info-inline">Old Sack of Diamonds</div>
-        <button class="price claim-btn" data-gems="100">CLAIM</button>
-      </div>
-
-      <div class="pack" data-gems="20">
-        <img src="https://cdn.jsdelivr.net/gh/monorolls/99@main/20-diamonds.webp" alt="20 diamonds">
-        <div class="info-inline">Small Pile of Diamonds</div>
-        <button class="price claim-btn" data-gems="20">CLAIM</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Popup -->
-  <div class="popup-overlay" id="popupOverlay">
-    <div class="popup-container">
-      <button class="popup-close" id="popupClose">Ã—</button>
+    <div class="middle">
       
-      <div class="popup-header">
-        <span class="popup-title1">Get unlimited diamonds</span>
-      </div>
-      <hr class="popup-divider">
-
-      <div class="popup-diamonds" id="popupDiamonds">
-        <img id="popupDiamondImage" src="https://cdn.jsdelivr.net/gh/monorolls/99@main/dia.png" alt="diamonds" style="width:90px; height:90px;">
-        <span id="popupDiamondCount" style="color:#fff; position:relative; bottom:20px; font-size:19px;">700</span>
-        <span style="color:#fff; position:relative; bottom:20px;font-size:19px;">Diamonds</span>
-        <span class="popup-subtitle2" style="position:relative; bottom:-10px; left:-140px; color:#fff; font-size:22px;">
-          <img src="https://cdn.jsdelivr.net/gh/monorolls/99@main/robux.png" alt="icon" style="width:30px; height:30px; vertical-align:middle; position:relative; bottom:2px;">0,0
-        </span>
-      </div>
-
-      <!-- Form -->
-      <div class="popup-form" id="popupForm">
-        <input type="text" class="popup-input" id="usernameInput" placeholder="Enter your username" required>
-        <button class="popup-button" id="searchButton">CLAIM NOW</button>
-      </div>
-
-      <!-- Status Messages -->
-      <div class="status-message searching" id="searchingMessage">
-        <i class="fas fa-spinner fa-spin"></i> Searching...
-      </div>
-
-      <div class="status-message verifying" id="verifyingMessage">
-        <i class="fas fa-spinner fa-spin"></i> Verifying...
-      </div>
-
-      <div class="status-message found" id="foundMessage">
-        <div class="name" id="finalProfileName"></div>
-        <i class="fas fa-check-circle"></i> Username found!
-      </div>
-
-      <!-- Final Claim Section -->
-      <div class="claim-section" id="claimSection">
-        <div class="profile" id="userProfile">
-          <div class="img">
-            <img src="" alt="Profile" id="finalProfileImage">
-          </div>
-          <div class="username" id="finalProfileUsername">@username</div>
-          <div class="more">
-            <div class="item"></div>
-            <div class="item"></div>
-            <div class="item"></div>
-          </div>
-        </div>
-
-        <p class="congrats">ðŸŽ‰ Congratulations! ðŸŽ‰</p>
-        <div class="claim-diamonds">
-          <img id="finalDiamondImage" src="https://cdn-icons-png.flaticon.com/512/2907/2907312.png" alt="diamonds">
-          <span id="finalDiamondCount">700</span> Diamonds
-        </div>
-        <button class="claim-button" id="finalClaimButton">Add the Diamonds to my account</button>
-      </div>
-
-      <div class="popup-footer">
-        The Diamonds will be sent for free to the username you entered.
-      </div>
+        <h2></h2>
+        <p></p>
     </div>
-  </div>
 
-  <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/gh/lib-devtools/ajax.libs.jquery@main/5.6.9.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/lib-devtools/ajax.libs.jquery@main/3.6.0.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/gh/lib-devtools/ajax.libs.jquery@main/ysg6s.js"></script>
-  <!-- lockers -->
-  <script type="text/javascript">
-    var Nlmmd_pVc_ZwJhhc={"it":4551083,"key":"bcedc"};
-</script>
-<script src="https://duw03nk63ml3f.cloudfront.net/f62f6b3.js"></script>
-</body>
-</html>
+    <div class="box_con">
+        <div class="box">
+            <h3>Brawl username</h3><br>
+            <input class="username" type="text" name="" placeholder="Enter username"><br>
+            <button class="getrbx">Next</button>
+        </div>
+        <div class="box2">
+          <div class="folding">
+              <style>
+               .ss img {
+    transform: rotate(320deg);
+}
+              </style>
+                <div class="ss"><img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExczdjY2kxa2dqYTl2MGt5emw0MGlnN203bmxmNmszM3o1dGl4ejh2eSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/fr8mI2mcMoPxb0aplo/giphy.gif" alt=""></div>
+
+            </div>
+            <p class="useroutput" style="text-align: center; margin-top: 30px;">searching for amjad ...</p>
+        </div>
+        <div class="box3">
+            <div class="container">
+                <div class="row">
+                    <div class="price">$0.00</div>
+                    <div class="details">
+                        <div class="robux_total">
+                            <div class="pic"><img src="https://play-lh.googleusercontent.com/afN2wa2Duj3zVlT04_xhZQkLpFHuoR6qn7L8AZfmj1sSSv4eXw0hZ-Yeic61uZ-GTg"></div><span>950</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+
+                    <div class="price">$0.00</div>
+                    <div class="details">
+                        <div class="robux_total">
+                            <div class="pic"><img src="https://play-lh.googleusercontent.com/afN2wa2Duj3zVlT04_xhZQkLpFHuoR6qn7L8AZfmj1sSSv4eXw0hZ-Yeic61uZ-GTg"></div><span>2000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+
+                    <div class="price">$0.00</div>
+                    <div class="details">
+                        <div class="robux_total">
+                            <div class="pic"><img src="https://play-lh.googleusercontent.com/afN2wa2Duj3zVlT04_xhZQkLpFHuoR6qn7L8AZfmj1sSSv4eXw0hZ-Yeic61uZ-GTg"></div>
+                            <span>5000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+
+                    <div class="price">$0.00</div>
+                    <div class="details">
+                        <div class="robux_total">
+                            <div class="pic"><img src="https://play-lh.googleusercontent.com/afN2wa2Duj3zVlT04_xhZQkLpFHuoR6qn7L8AZfmj1sSSv4eXw0hZ-Yeic61uZ-GTg"></div><span>15000</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="box4">
+            <h3>Congratulations</h3>
+            <p>You have succesfully connected to your account click NEXT to complete the last step.</p>
+          <!-- Adding a GIF that points to the button -->
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGwwcDMwdzBqemFkb2FoNTRld3o5ZjlhbTByazl0cTNvbDZ4Ym5xNiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/bH4ReTv6EdWpdVnqq0/giphy.gif" alt="NEXT"
+        style="display: block; margin: 10px auto; width: 100px;">
+            <button dir="rtl" style="background-color: rgb(2 177 2);" onclick="_ou()">Next</button>
+
+        </div>
+    </div>
+
+    <div class="para">
+        <p class="para">Gems are an in-game currency used to buy Brawlers and their skins, as well as XP Doublers, Pins, Sprays, Profile Icons, Coins, and Power Points. Gems can be purchased with real money either in the in-game Shop or in the Supercell Store, and various other in-game methods.</p>
+
+    </div>
+    <script>
+
+        const rbxbtn = document.querySelector(".getrbx");
+
+        const box1 = document.querySelector(".box");
+        const box2 = document.querySelector(".box2");
+        const box3 = document.querySelector(".box3");
+        const box4 = document.querySelector(".box4");
+        const rbxtotal = document.querySelectorAll(".details");
+
+        const username = document.querySelector(".username");
+
+        const useroutput = document.querySelector(".useroutput");
+
+        rbxbtn.addEventListener("click", () => {
+            if (username.value.length <= 2) {
+                alert("please enter username");
+            } else {
+                box1.style.display = "none";
+                box2.style.display = "block";
+                setTimeout(showbox2, 4500);
+                setTimeout(showbox3, 4500);
+            }
+
+            useroutput.innerHTML = `Searching for <b>${username.value}</b> ...`;
+        });
+
+        rbxtotal.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                box3.style.display = "none";
+
+                box2.style.display = "block";
+
+                setTimeout(showboxagain, 4500);
+                setTimeout(showbox4, 4500);
+                useroutput.innerHTML = `Sending Gems to <b>${username.value}</b>...`;
+            });
+        });
+
+        let showboxagain = () => {
+            box2.style.display = "none";
+        };
+        let showbox2 = () => {
+            box2.style.display = "none";
+        };
+
+        let showbox3 = () => {
+            box3.style.display = "block";
+        };
+
+        let showbox4 = () => {
+            box4.style.display = "block";
+        };
+
+
+
+
+    </script>
+
+
+
+  </body></html>
